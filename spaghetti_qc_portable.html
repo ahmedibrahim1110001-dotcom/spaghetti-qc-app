@@ -93,58 +93,20 @@ Check your Browserslist config to be sure that your targets are set up correctly
   <style>
 
     :root {
-      --background: #f6f4ef;
-      --content: #f6f4ef;
-      --card: #ffffff;
-      --sidebar: #ffffff;
-      --border: #dfd9cc;
-      --card-border: #ece7dc;
-      --foreground: #1c1917;
-      --muted-foreground: #645d52;
-      --placeholder: #9a9183;
-      --code-foreground: #92400e;
-      --primary: #b45309;
-      --primary-foreground: #ffffff;
-      --secondary: #f1ede4;
-      --secondary-foreground: #1c1917;
-      --accent: #d97706;
-      --link: #b45309;
-      --success: #15803d;
-      --warning: #b45309;
-      --error: #b91c1c;
-      --chart-1: #0284c7;
-      --chart-2: #15803d;
-      --chart-3: #d97706;
-      --chart-4: #be123c;
-      --chart-5: #0f766e;
-      --chart-6: #64748b;
+      --background: #f6f4ef; --content: #f6f4ef; --card: #ffffff; --sidebar: #ffffff;
+      --border: #dfd9cc; --card-border: #ece7dc; --foreground: #1c1917; --muted-foreground: #645d52;
+      --placeholder: #9a9183; --code-foreground: #92400e; --primary: #b45309; --primary-foreground: #ffffff;
+      --secondary: #f1ede4; --secondary-foreground: #1c1917; --accent: #d97706; --link: #b45309;
+      --success: #15803d; --warning: #b45309; --error: #b91c1c;
+      --chart-1: #0284c7; --chart-2: #15803d; --chart-3: #d97706; --chart-4: #be123c; --chart-5: #0f766e; --chart-6: #64748b;
     }
     html.dark {
-      --background: #141210;
-      --content: #141210;
-      --card: #1f1c18;
-      --sidebar: #1b1815;
-      --border: #3a342c;
-      --card-border: #2c2721;
-      --foreground: #f5f2eb;
-      --muted-foreground: #b2a898;
-      --placeholder: #7d7466;
-      --code-foreground: #fbbf24;
-      --primary: #d97706;
-      --primary-foreground: #141210;
-      --secondary: #2a2620;
-      --secondary-foreground: #f5f2eb;
-      --accent: #f59e0b;
-      --link: #fbbf24;
-      --success: #22c55e;
-      --warning: #f59e0b;
-      --error: #ef4444;
-      --chart-1: #38bdf8;
-      --chart-2: #4ade80;
-      --chart-3: #fbbf24;
-      --chart-4: #fb7185;
-      --chart-5: #2dd4bf;
-      --chart-6: #94a3b8;
+      --background: #141210; --content: #141210; --card: #1f1c18; --sidebar: #1b1815;
+      --border: #3a342c; --card-border: #2c2721; --foreground: #f5f2eb; --muted-foreground: #b2a898;
+      --placeholder: #7d7466; --code-foreground: #fbbf24; --primary: #d97706; --primary-foreground: #141210;
+      --secondary: #2a2620; --secondary-foreground: #f5f2eb; --accent: #f59e0b; --link: #fbbf24;
+      --success: #22c55e; --warning: #f59e0b; --error: #ef4444;
+      --chart-1: #38bdf8; --chart-2: #4ade80; --chart-3: #fbbf24; --chart-4: #fb7185; --chart-5: #2dd4bf; --chart-6: #94a3b8;
     }
     * { box-sizing: border-box; }
     html, body {
@@ -217,10 +179,10 @@ Check your Browserslist config to be sure that your targets are set up correctly
     .nav-tab {
       display: inline-flex;
       align-items: center;
-      gap: 0.4rem;
-      padding: 0.55rem 0.9rem;
+      gap: 0.35rem;
+      padding: 0.48rem 0.68rem;
       border-radius: 0.625rem;
-      font-size: 0.8125rem;
+      font-size: 0.78rem;
       font-weight: 600;
       color: var(--muted-foreground);
       white-space: nowrap;
@@ -366,7 +328,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
           </div>
           <div class="min-w-0">
             <h1 class="text-base sm:text-lg font-bold tracking-tight truncate">نظام جودة مصنع مكرونة إسباجيتي</h1>
-            <p id="header-subtitle" class="text-xs text-[var(--muted-foreground)] truncate">إدارة الرطوبة والحرارة، الجودة والطهي، مقارنة الدقيق، مكافحة السوس، سلامة الغذاء وCAPA</p>
+            <p id="header-subtitle" class="text-xs text-[var(--muted-foreground)] truncate">إدارة الرطوبة والحرارة، الجودة والطهي، مقارنة الدقيق، مكافحة السوس، سلامة الغذاء و CAPA</p>
           </div>
         </div>
         <div class="flex items-center gap-2 flex-wrap">
@@ -391,7 +353,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
       </div>
 
       <!-- Shift Bar -->
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 pt-3 border-t border-[var(--card-border)]">
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-[1.1fr_0.9fr_1.15fr_1fr_0.95fr_1.7fr] gap-2.5 pt-3 border-t border-[var(--card-border)]">
         <div>
           <label class="block text-xs text-[var(--muted-foreground)] mb-1">التاريخ</label>
           <input id="shift-date" type="date" class="app-input text-xs py-1.5 tabular-nums" />
@@ -433,7 +395,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
     <div id="pest-alert-banner" class="no-print hidden rounded-xl p-3 border flex flex-wrap items-center justify-between gap-2"></div>
 
     <!-- Main Navigation Tabs -->
-    <nav class="no-print app-card p-1.5 overflow-x-auto scroll-thin flex items-center gap-1" role="tablist" aria-label="أقسام التطبيق">
+    <nav class="no-print app-card p-1.5 overflow-x-auto scroll-thin flex items-center lg:justify-between gap-1" role="tablist" aria-label="أقسام التطبيق">
       <button class="nav-tab active" data-tab="dashboard" role="tab">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
         لوحة التحكم
@@ -441,7 +403,7 @@ Check your Browserslist config to be sure that your targets are set up correctly
       <button class="nav-tab" data-tab="checklist" role="tab">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
         مهام الوردية
-        <span id="nav-badge-tasks" class="text-xs px-1.5 py-0.5 rounded-full tabular-nums" style="background: rgba(255,255,255,0.2);"></span>
+        <span id="nav-badge-tasks" class="text-xs px-1.5 py-0.5 rounded-full tabular-nums" style="background: color-mix(in srgb, currentColor 14%, transparent);"></span>
       </button>
       <button class="nav-tab" data-tab="moisture" role="tab">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
@@ -449,11 +411,11 @@ Check your Browserslist config to be sure that your targets are set up correctly
       </button>
       <button class="nav-tab" data-tab="quality" role="tab">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-        الجودة والكسر والطهي
+        الجودة والطهي
       </button>
       <button class="nav-tab" data-tab="compare" role="tab">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
-        مقارنة الدقيق والإنتاج
+        مقارنة الدقيق
       </button>
       <button class="nav-tab" data-tab="pest" role="tab">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
@@ -462,11 +424,11 @@ Check your Browserslist config to be sure that your targets are set up correctly
       </button>
       <button class="nav-tab" data-tab="capa" role="tab">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
-        تصوير المشاكل و CAPA
+        المشاكل و CAPA
       </button>
       <button class="nav-tab" data-tab="reports" role="tab">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-        التقرير والسجل PDF
+        التقرير PDF
       </button>
     </nav>
 
@@ -1454,13 +1416,13 @@ Check your Browserslist config to be sure that your targets are set up correctly
 
   function renderComparisonBarsSVG(bA, bB) {
     const metrics = [
-      { label: 'اللون (/10)', a: num(bA.colorScore, 0), b: num(bB.colorScore, 0), max: 10 },
-      { label: 'الشكل (/10)', a: num(bA.shapeScore, 0), b: num(bB.shapeScore, 0), max: 10 },
-      { label: 'الطهي (/10)', a: num(bA.cookScore, 0), b: num(bB.cookScore, 0), max: 10 },
+      { label: 'اللون (من 10)', a: num(bA.colorScore, 0), b: num(bB.colorScore, 0), max: 10 },
+      { label: 'الشكل (من 10)', a: num(bA.shapeScore, 0), b: num(bB.shapeScore, 0), max: 10 },
+      { label: 'الطهي (من 10)', a: num(bA.cookScore, 0), b: num(bB.cookScore, 0), max: 10 },
       { label: 'البروتين %', a: num(bA.protein, 0), b: num(bB.protein, 0), max: 16 },
       { label: 'سلامة الكسر (عكسي)', a: Math.max(0, 10 - num(bA.breakagePct, 0) * 2.5), b: Math.max(0, 10 - num(bB.breakagePct, 0) * 2.5), max: 10 }
     ];
-    const W = 620, H = 220, pL = 130, pR = 26, pT = 26, pB = 18;
+    const W = 640, H = 228, pL = 148, pR = 34, pT = 30, pB = 18;
     const rowH = (H - pT - pB) / metrics.length;
     const maxW = W - pL - pR;
 
@@ -1469,22 +1431,22 @@ Check your Browserslist config to be sure that your targets are set up correctly
       const wA = Math.max(2, (m.a / m.max) * maxW);
       const wB = Math.max(2, (m.b / m.max) * maxW);
       return `
-        <text x="${pL - 10}" y="${y + 18}" text-anchor="end" fill="var(--foreground)" font-size="12" font-weight="600">${m.label}</text>
+        <text x="${pL - 14}" y="${y + 18}" text-anchor="end" direction="rtl" unicode-bidi="embed" fill="var(--foreground)" font-size="12" font-weight="600">${m.label}</text>
         <rect x="${pL}" y="${y + 4}" width="${wA.toFixed(1)}" height="11" rx="3" fill="var(--chart-1)"/>
-        <text x="${(pL + wA + 6).toFixed(1)}" y="${y + 13}" fill="var(--chart-1)" font-size="11" font-weight="700">${m.a.toFixed(1)}</text>
+        <text x="${(pL + wA + 7).toFixed(1)}" y="${y + 13}" fill="var(--chart-1)" font-size="11" font-weight="700">${m.a.toFixed(1)}</text>
         <rect x="${pL}" y="${y + 18}" width="${wB.toFixed(1)}" height="11" rx="3" fill="var(--chart-3)"/>
-        <text x="${(pL + wB + 6).toFixed(1)}" y="${y + 27}" fill="var(--chart-3)" font-size="11" font-weight="700">${m.b.toFixed(1)}</text>
+        <text x="${(pL + wB + 7).toFixed(1)}" y="${y + 27}" fill="var(--chart-3)" font-size="11" font-weight="700">${m.b.toFixed(1)}</text>
       `;
     }).join('');
 
     return `
       <div class="w-full overflow-x-auto scroll-thin" dir="ltr">
-        <svg viewBox="0 0 ${W} ${H}" class="w-full min-w-[420px] h-auto">
-          <g transform="translate(${pL}, 12)">
+        <svg viewBox="0 0 ${W} ${H}" class="w-full min-w-[440px] h-auto">
+          <g transform="translate(${pL}, 14)">
             <rect x="0" y="-8" width="12" height="8" rx="2" fill="var(--chart-1)"/>
-            <text x="17" y="0" fill="var(--foreground)" font-size="11">${escHtml(bA.batchCode || bA.name)}</text>
+            <text x="18" y="0" fill="var(--foreground)" font-size="11" font-weight="600">${escHtml(bA.batchCode || bA.name)}</text>
             <rect x="175" y="-8" width="12" height="8" rx="2" fill="var(--chart-3)"/>
-            <text x="192" y="0" fill="var(--foreground)" font-size="11">${escHtml(bB.batchCode || bB.name)}</text>
+            <text x="193" y="0" fill="var(--foreground)" font-size="11" font-weight="600">${escHtml(bB.batchCode || bB.name)}</text>
           </g>
           ${rows}
         </svg>
@@ -3664,7 +3626,6 @@ Check your Browserslist config to be sure that your targets are set up correctly
 
 <script>
 (() => {
-  // Theme persistence (light / dark)
   const THEME_KEY = 'spaghetti_qc_theme';
   function applyTheme(mode) {
     document.documentElement.classList.toggle('dark', mode === 'dark');
@@ -3680,8 +3641,6 @@ Check your Browserslist config to be sure that your targets are set up correctly
     try { localStorage.setItem(THEME_KEY, next); } catch {}
     applyTheme(next);
   });
-
-  // Share button (native share on Android/iOS or copy link)
   document.getElementById('btn-share-app')?.addEventListener('click', async () => {
     const shareData = {
       title: 'جودة مكرونة إسباجيتي — مهندس الجودة',
@@ -3689,14 +3648,11 @@ Check your Browserslist config to be sure that your targets are set up correctly
       url: location.href.startsWith('http') ? location.href : undefined
     };
     try {
-      if (navigator.share && shareData.url) {
-        await navigator.share(shareData);
-      } else if (shareData.url && navigator.clipboard) {
+      if (navigator.share && shareData.url) await navigator.share(shareData);
+      else if (shareData.url && navigator.clipboard) {
         await navigator.clipboard.writeText(shareData.url);
         alert('تم نسخ رابط التطبيق — تقدر تبعته على واتساب أو تليجرام فورًا!');
-      } else {
-        alert('لتبعت التطبيق: شارك رابط الموقع أو ابعت ملف spaghetti_qc_portable.html مباشرة على واتساب أو تليجرام.');
-      }
+      } else alert('لتبعت التطبيق: شارك رابط الموقع أو ابعت ملف spaghetti_qc_portable.html مباشرة على واتساب أو تليجرام.');
     } catch {}
   });
 })();
