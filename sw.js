@@ -1,4 +1,4 @@
-const CACHE_NAME = 'spaghetti-qc-v2';
+const CACHE_NAME = 'spaghetti-qc-v3';
 const ASSETS = [
   './',
   './index.html',
